@@ -394,8 +394,17 @@
     "name": "Spectr-W3",
     "description": "The information accumulated in the SPECTR-W3 ADB contains over 450,000 records and includes factual ",
     "url": "http://spectr-w3.snz.ru/vamdc/tap/",
-    "active": false,
-    "restrictables": []
+    "active": true,
+    "restrictables": [
+      "AtomNuclearCharge",
+      "AtomSymbol",
+      "Inchi",
+      "InchiKey",
+      "IonCharge",
+      "RadTransProbabilityA",
+      "RadTransProbabilityOscillatorStrength",
+      "RadTransWavelength"
+    ]
   },
   {
     "id": "ivo://vamdc/sesam/tap-xsams",
