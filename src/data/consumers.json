@@ -42,7 +42,7 @@
     "id": "molecularspectroscopyxsams2html",
     "name": "Molecular spectroscopy XSAMS to HTML",
     "description": "XSAMS processor converting a XSAMS file containing molecular spectroscopy data into a HTML file",
-    "url": "https://xsamsconsumers.vamdc.eu/applyXSL/molecularxsams2html/service",
+    "url": "http://xsamsconsumers.vamdc.eu/applyXSL/molecularxsams2html/service",
     "outputType": "text/html",
     "dataTypes": [
       "atoms",
